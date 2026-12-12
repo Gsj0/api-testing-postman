@@ -12,7 +12,6 @@ The collection runs two ways: by hand in Postman, and headless through Newman, b
 RestfulBooker.postman_collection.json        the tests
 RestfulBooker.qa.postman_environment.json    baseUrl, credentials, captured ids
 .github/workflows/newman.yml                 runs the suite on push, on PR, weekly, or on demand
-newman-report.html                           HTML report from a real run
 ```
 
 ## Test strategy
@@ -60,7 +59,7 @@ newman run RestfulBooker.postman_collection.json \
 
 ### In CI
 
-`.github/workflows/newman.yml` runs on every push to `main`, on pull requests, weekly on a schedule, and on demand from the Actions tab. It installs Newman, runs the collection, and uploads `newman-report.html` as a build artifact you can download and open.
+`.github/workflows/newman.yml` runs on every push to `main`, on pull requests, weekly on a schedule, and on demand from the Actions tab. It installs Newman, runs the collection, and uploads the generated `newman-report.html` as a build artifact you can download and open. The report is built on every run rather than committed, so it always reflects the latest code.
 
 ## Results from a real run
 
