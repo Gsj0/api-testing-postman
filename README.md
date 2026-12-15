@@ -85,3 +85,10 @@ Local run, this machine, against the live practice API:
 - This is a practice API, not a product. It is a Heroku free tier app, so the first request of the day can be slow while it wakes up. The health check exists partly for that reason.
 - The suite does not test load, security beyond the token cases, or the UI. It tests the API contract.
 - The two access-control cases are observations about this API, not bugs. Creating without a token is intended for a shared sandbox; in a real product it would be a finding worth raising.
+
+## Links
+
+- Repository: https://github.com/Gsj0/api-testing-postman
+- More writing: https://dev.to/usifz
+- X: https://x.com/usifZcs
+- Tags: #QA #API #Postman #Newman #TestAutomation
