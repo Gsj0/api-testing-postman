@@ -88,7 +88,6 @@ Local run, this machine, against the live practice API:
 
 ## Links
 
+- X thread: https://x.com/usifZcs/status/2132415049394160113
 - Repository: https://github.com/Gsj0/api-testing-postman
-- More writing: https://dev.to/usifz
-- X: https://x.com/usifZcs
 - Tags: #QA #API #Postman #Newman #TestAutomation
